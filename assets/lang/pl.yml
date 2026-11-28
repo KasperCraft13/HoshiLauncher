@@ -1,0 +1,193 @@
+# HoshiLauncher – język polski (szablon / oficjalny pl.yml)
+# Kod języka = nazwa pliku bez rozszerzenia (pl.yml → pl)
+# Format: klucz: wartość   (jedna linia; \n = nowa linia w tekście)
+# Placeholders: {0} {1} …
+# Umieść w: assets/lang/  lub  %APPDATA%\.hoshilauncher\assets\lang\
+# Repo: assets/lang/pl.yml
+
+lang.name: Polski
+app.name: HoshiLauncher
+nav.play: Graj
+nav.instances: Instalacje
+nav.console: Konsola
+nav.settings: Ustawienia
+play.title: Graj
+play.subtitle: Przejdź do zakładki Instalacje, aby zarządzać instancjami.
+play.welcome: Witaj w HoshiLauncher
+play.hello: Cześć, {0}
+play.browse: Przeglądaj Zasoby
+play.quick: Szybkie instancje
+play.resources: Zarządzanie zawartością
+play.servers: Top serwery
+play.time.title: Twój czas gry
+play.time.today: "Dziś: {0}"
+play.time.week: "Ostatnie 7 dni: {0}"
+play.no.instances: Brak instancji – utwórz w zakładce Instalacje
+play.copy.ip: Kopiuj IP
+play.ip.copied: "Skopiowano: {0}"
+settings.title: Ustawienia
+settings.language: Język
+settings.lang.note: Języki z folderu assets (pliki .yml). Możesz dodać własne.
+settings.lang.import: Prześlij plik językowy…
+settings.lang.import.ok: "Zaimportowano język: {0}"
+settings.lang.import.fail: Nie udało się zaimportować pliku.
+settings.lang.upload.title: Dodaj własny język
+settings.lang.upload.desc: Prześlij plik .yml / .yaml / .json. Nazwa pliku = kod języka (np. fr.yml).
+settings.lang.upload.btn: Wybierz plik językowy
+settings.lang.upload.drop: Kliknij, aby wybrać plik tłumaczenia
+settings.lang.upload.formats: "Obsługiwane: .yml  ·  .yaml  ·  .json"
+settings.lang.upload.success: "Zaimportowano: {0}"
+settings.lang.upload.fail: Import nieudany
+settings.lang.current: Aktywny język
+settings.lang.available: Dostępne języki
+settings.lang.template: Szablon PL z GitHuba
+settings.lang.folder: Folder języków
+settings.lang.github: Pobierz szablon PL (.yml)
+settings.lang.github.hint: Otwórz w przeglądarce bazowy polski plik z GitHuba – skopiuj i przetłumacz.
+settings.lang.open.folder: Otwórz folder języków
+settings.ram: PAMIĘĆ RAM (MINECRAFT)
+settings.ram.hint: "Wykryto ok. {0} GB w systemie. Max w launcherze: {1} GB (zostaw trochę dla systemu)."
+settings.save: Zapisz
+settings.close: Zamknij
+settings.saved: "Ustawienia zapisane. RAM: {0} GB"
+settings.options: OPCJE
+settings.anim: Animowane tło
+settings.discord: Discord Rich Presence
+settings.hz: Odświeżanie ekranu w grze
+settings.hz.auto: Auto (aktualny tryb Windows)
+settings.hz.off: Nie zmieniaj (domyślne Minecrafta)
+settings.hz.hint: Minecraft w trybie pełnoekranowym użyje tej częstotliwości zamiast przełączać monitor na niższą (np. 30 Hz).
+settings.open.folder: Otwórz folder launchera
+settings.check.update: Sprawdź aktualizacje
+settings.check.update.run: Sprawdzanie aktualizacji...
+settings.update.info: Aktualizacje sprawdzane są automatycznie przy starcie (instalacja jpackage).
+splash.loading: Inicjalizacja systemów...
+console.title: Konsola / Logi
+console.clear: Wyczyść
+console.copy: Kopiuj
+console.save: Zapisz
+console.search: Szukaj w logach…
+console.subtitle: Logi launchera i Minecrafta na żywo
+console.ready: Konsola gotowa. Logi pojawią się przy uruchomieniu gry.
+console.cleared: Wyczyszczono logi.
+console.copied: Skopiowano logi do schowka.
+console.saved: Zapisano logi.
+console.lines: "Linii: {0}"
+settings.tools: Narzędzia
+settings.section.appearance: Wygląd i obecność
+nav.section: Nawigacja
+sidebar.version: Wersja {0}
+instances.title: Instalacje
+instances.subtitle: Zarządzaj swoimi instancjami Minecraft
+instances.new: + Nowa instalacja
+instances.quick: INSTALACJE
+instances.create.title: Nowa instalacja
+instances.create.heading: Utwórz nową instalację
+instances.create.sub: Fabric · Quilt · Forge · NeoForge · mody dodasz później
+instances.name: NAZWA
+instances.loader: LOADER
+instances.mc.version: WERSJA MINECRAFT
+instances.quilt.note: Quilt jest tymczasowo niedostępny (wersja beta)
+instances.create.btn: Utwórz instalację
+instances.play: Graj
+instances.menu.play: Uruchom
+instances.menu.folder: Otwórz folder
+instances.menu.icon: Ustaw ikonę…
+instances.menu.dup: Duplikuj
+instances.menu.del: Usuń
+instances.menu.edit: Edytuj…
+instances.menu.mods: Otwórz folder modów
+instances.menu.export: Eksportuj (zip)
+instances.del.confirm: "Usunąć instalację \"{0}\"?\n(mody, światy, ustawienia)"
+instances.del.title: Usuń
+instances.error.name: Podaj nazwę instalacji.
+instances.error.exists: Instancja o tej nazwie już istnieje.
+instances.error: Błąd
+instances.edit: Edytuj instancję
+instances.edit.saved: Zapisano ustawienia instancji.
+instances.java: ŚCIEŻKA JAVA (opcjonalnie)
+instances.jvm: DODATKOWE ARGUMENTY JVM
+instances.import.zip: Import ZIP
+instances.import.mrpack: Import mrpack
+instances.export.ok: "Wyeksportowano:"
+instances.import.ok: "Zaimportowano:"
+instances.mrpack.ok: "Zaimportowano mrpack:"
+mods.title: Przeglądaj
+mods.tab.mods: Mody
+mods.tab.packs: Texture packi
+mods.tab.shaders: Shadery
+mods.tab.datapacks: Datapacki
+mods.tab.modpacks: Modpacki
+mods.search: Szukaj
+mods.loading: Ładowanie...
+mods.loading.list: Ładowanie listy...
+mods.searching: "Szukam: {0}..."
+mods.empty: Brak wyników.
+mods.add: Dodaj do mods instancji
+mods.remove: Usuń
+mods.remove.confirm: "Czy na pewno chcesz usunąć:\n{0}?"
+mods.manage: Mody instancji
+mods.enable: Włącz
+mods.disable: Wyłącz
+mods.empty.list: Brak modów w tej instancji.
+mods.toggle.ok: "Zaktualizowano: {0}"
+mods.update.all: Aktualizuj mody
+mods.update.done: Aktualizacja modów zakończona.
+mods.sort: "Sort:"
+mods.category: "Kat:"
+common.error: Błąd
+common.success: Sukces
+common.info: Info
+accounts.title: Konta
+accounts.manage: Konta…
+accounts.current: Konto
+accounts.empty: Brak kont – dodaj offline lub Microsoft.
+accounts.add.offline: + Offline
+accounts.add.microsoft: + Microsoft
+accounts.offline.prompt: "Nazwa gracza (offline):"
+accounts.use: Użyj
+accounts.remove: Usuń
+accounts.remove.confirm: "Usunąć konto \"{0}\"?"
+accounts.added: "Dodano konto: {0}"
+accounts.ms.title: Logowanie Microsoft
+accounts.ms.starting: Łączenie z Microsoft…
+accounts.ms.enter: "Wpisz kod na stronie Microsoft:"
+accounts.ms.hint: Otwórz {0} i wpisz kod powyżej.
+accounts.ms.copy: Kopiuj kod
+accounts.ms.open: Otwórz stronę
+accounts.ms.copied: Kod skopiowany do schowka.
+accounts.ms.ok: "Zalogowano: {0}"
+update.available: Dostępna aktualizacja
+update.yours: Twoja wersja
+update.must: Aby korzystać z launchera, musisz zaktualizować. Pobrać teraz?
+update.now: Aktualizuj
+update.close: Zamknij
+update.downloading: Pobieranie aktualizacji...
+update.installing: Instalowanie – launcher uruchomi się ponownie...
+log.init: Inicjalizacja...
+log.libs: Wypakowywanie bibliotek...
+log.args: Generowanie argumentów startowych...
+log.starting: Uruchamianie procesu Minecrafta...
+log.started: Gra uruchomiona! Miłej gry.
+log.java: "Wymagana Java: {0}"
+log.mc.missing: Brak plików Minecraft {0} – pobieram z serwerów Mojang...
+log.forge.use: "Używam instalacji Forge: {0}"
+log.neoforge.use: "Używam instalacji NeoForge: {0}"
+log.assets.official: Używam assetów z oficjalnego .minecraft
+log.dl.versions: Pobieranie listy wersji Minecraft...
+log.dl.version.json: Pobieranie JSON wersji {0}...
+log.dl.client: Pobieranie klienta Minecraft {0}...
+log.dl.client.ok: Pobrano Minecraft {0}.
+log.dl.fabric: Pobieranie profilu Fabric ({0})...
+log.dl.quilt: Pobieranie profilu Quilt ({0})...
+log.dl.forge: Szukanie Forge dla MC {0}...
+log.dl.neoforge: Szukanie NeoForge dla MC {0}...
+log.java.missing: Brak Javy {0} – pobieram...
+log.java.ready: Java {0} gotowa.
+log.java.extract: Rozpakowywanie Javy {0}...
+log.java.pct: "Pobieranie Javy {0}: {1}%"
+crash.title: Minecraft się wyłączył
+crash.body: "Proces zakończył się kodem {0}.\nOtworzyć folder crash-reports?"
+crash.open: Otwórz crash-reports
+crash.close: Zamknij
+play.time: "Czas gry: {0}"
